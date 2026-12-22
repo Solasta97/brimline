@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     "A portfolio demo: a fictional made-to-order 3D-print and CNC shop where AI reads the language and code decides prices, dates, permissions and plans.",
 };
 
-const REPO = "https://github.com/SalNexflow/brimline";
+const REPO = "https://github.com/Solasta97/brimline";
 // The repository is private: a link would show visitors GitHub's 404. Set to true once it is public
 // and the links to the source and the README appear (D202).
 const REPO_PUBLIC = false;

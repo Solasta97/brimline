@@ -34,7 +34,7 @@ Remotion. Craft rules: `.claude/skills/motion-video/SKILL.md`.
 | 16 | 63.0 to 66.6 | Number reveal | Two short lines on one card | "Unsafe calls passed: 0 of 10." / "Without Proceed: 0" | 9 words, 3.5 s, 3.6 s | N8, N9, N10 | blur dissolve |
 | 17a | 66.6 to 70.2 | Number reveal | "38.4" settles, then "10.8" beside it | "80 jobs. Late: earliest-due-date 38.4, ours 10.8" (each part of "earliest-due-date" counted as a word) | 9 words, 3.5 s, 3.6 s | N11 | hard cut on the beat |
 | 17b | 70.2 to 73.2 | Number reveal | "15 / 15" settles | "Better on 15 of 15 plans" + source line "lower weighted cost than earliest-due-date, seeded 20 to 80-job plans" | 6 words, 2.5 s, 3.0 s | N12 | hard cut |
-| 18 | 73.2 to 77.4 | Typewriter + end card | Monospace caps type out, then the logo holds | "BRIMLINE" / "FICTIONAL SHOP · FAKE DATA · SIMULATED MACHINES" / "github.com/SalNexflow/brimline" | held 2.4 s | none | end |
+| 18 | 73.2 to 77.4 | Typewriter + end card | Monospace caps type out, then the logo holds | "BRIMLINE" / "FICTIONAL SHOP · FAKE DATA · SIMULATED MACHINES" / "github.com/Solasta97/brimline" | held 2.4 s | none | end |
 
 Chapters: opening 0 to 14.4 s, AI versus code 14.4 to 29.4 s, the checker 29.4 to 41.4 s,
 re-plan 41.4 to 54.6 s, dispatch 54.6 to 66.6 s, results 66.6 to 77.4 s.

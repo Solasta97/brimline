@@ -59,7 +59,7 @@ export function EndCard() {
       <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", gap: 30 }}>
         <Typewriter text="BRIMLINE" from={4} size={96} perChar={2} cursor={false} />
         <Typewriter text="FICTIONAL SHOP · FAKE DATA · SIMULATED MACHINES" from={24} size={34} perChar={0.9} cursor={false} />
-        <Typewriter text="github.com/SalNexflow/brimline" from={70} size={34} perChar={0.9} />
+        <Typewriter text="github.com/Solasta97/brimline" from={70} size={34} perChar={0.9} />
       </AbsoluteFill>
     </Page>
   );
